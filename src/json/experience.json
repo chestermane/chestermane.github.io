@@ -1,0 +1,91 @@
+[
+  {
+    "id": "centene",
+    "company": "Centene",
+    "title": "Senior Software Engineer",
+    "startDate": "04-2026",
+    "endDate": null,
+    "current": true,
+    "type": "contract",
+    "industry": "Healthcare",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "TanStack Query",
+      "Vitest"
+    ],
+    "highlights": [
+      "Developed enterprise healthcare applications.",
+      "Built scalable frontend and backend-for-frontend solutions.",
+      "Implemented application analytics and observability.",
+      "Contributed to API integrations and application modernization."
+    ]
+  },
+  {
+    "id": "marriott",
+    "company": "Marriott International",
+    "title": "Senior Software Engineer",
+    "startDate": "01-2024",
+    "endDate": "09-2025",
+    "current": false,
+    "industry": "Hospitality",
+    "technologies": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "NestJS",
+      "GraphQL",
+      "Nx",
+      "Mantine",
+      "TanStack Query",
+      "Vitest",
+      "React Testing Library",
+      "Storybook"
+    ],
+    "highlights": [
+      "Developed enterprise hotel operations applications.",
+      "Built reservation, payment and digital check-in workflows.",
+      "Reduced GraphQL load times by 35%.",
+      "Reduced UI defects by 40%.",
+      "Improved release cycles by 20%."
+    ]
+  },
+  {
+    "id": "nitrogen",
+    "company": "Nitrogen",
+    "title": "Software Engineer",
+    "startDate": null,
+    "endDate": null,
+    "current": false,
+    "industry": "Financial Technology",
+    "technologies": [
+      "Serverless",
+      "Cloud Architecture"
+    ],
+    "highlights": [
+      "Developed serverless application solutions.",
+      "Reduced infrastructure costs by 25%."
+    ]
+  },
+  {
+    "id": "delta",
+    "company": "Delta Air Lines",
+    "title": "Software Engineer",
+    "startDate": null,
+    "endDate": null,
+    "current": false,
+    "industry": "Aviation",
+    "technologies": [
+      "Angular",
+      "JavaScript",
+      "Adobe Experience Manager"
+    ],
+    "highlights": [
+      "Contributed to enterprise application modernization.",
+      "Supported migration from Angular to Adobe Experience Manager.",
+      "Reduced technical debt by 35%."
+    ]
+  }
+]
